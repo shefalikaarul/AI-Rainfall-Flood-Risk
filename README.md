@@ -1,7 +1,7 @@
 # AI Rainfall Flood Risk Predictor
 
 ## Overview
-This project is a beginner Python program that estimates flood risk based on rainfall, elevation, and whether the location is near a river or water body.
+AI Rainfall Flood Risk Predictor is a web application that estimates flood risk using environmental factors including rainfall, elevation, and proximity to rivers. The application combines rule-based risk analysis with generative AI to provide users with an easy-to-understand explanation of potential flood conditions.
 
 ## Why This Project Relates to Geosystems Engineering
 Geosystems Engineering includes topics such as water resources, environmental risk, flooding, drainage, terrain, and infrastructure. This project connects basic Python programming with a real-world geosystems problem.
