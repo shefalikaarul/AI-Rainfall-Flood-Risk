@@ -37,3 +37,22 @@ Flood Risk Level: High
 - Environmental risk analysis
 - Prompt engineering
 - Generative AI
+
+## Web app
+
+This repository includes a simple Flask web app wrapping the same prediction logic from the CLI script.
+
+Run locally:
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 app.py
+```
+
+Open http://127.0.0.1:5000 in your browser and use the form to predict flood risk.
+
+Files added for the web app:
+
+- `app.py` - Flask application that exposes the prediction logic via a web form.
+- `templates/index.html` - Frontend form and result view.
+- `requirements.txt` - Python dependency list.
