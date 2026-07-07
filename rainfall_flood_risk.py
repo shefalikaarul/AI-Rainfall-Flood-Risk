@@ -1,4 +1,4 @@
-print("AI Rainfall Flood Risk Predictor changed by arul")
+print("AI Rainfall Flood Risk Predictor ")
 print("--------------------------------")
 
 city = input("Enter city name: ")
